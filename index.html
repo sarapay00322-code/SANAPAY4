@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سارة باي - SARA PAY</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root { --main-orange: #FF7000; --dark-blue: #0A0E27; --bg-gray: #F8F9FB; }
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background-color: var(--bg-gray); margin: 0; padding-bottom: 80px; }
+        
+        /* الهيدر العلوي */
+        .app-bar { background: white; padding: 15px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee; }
+        .logo { color: var(--main-orange); font-weight: bold; font-size: 20px; display: flex; align-items: center; gap: 5px; }
+
+        /* بطاقة الرصيد الكبيرة */
+        .balance-card { background: var(--main-orange); margin: 15px; padding: 25px; border-radius: 25px; color: white; position: relative; overflow: hidden; }
+        .balance-card::after { content: ''; position: absolute; right: -20px; top: -20px; width: 100px; height: 100px; background: rgba(255,255,255,0.1); border-radius: 50%; }
+        .balance-label { font-size: 14px; opacity: 0.9; }
+        .balance-amount { font-size: 32px; font-weight: bold; margin: 10px 0; }
+        .card-footer { display: flex; justify-content: space-between; margin-top: 20px; font-size: 13px; }
+
+        /* أزرار الخدمات السريعة */
+        .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 0 15px; }
+        .service-item { background: white; padding: 20px 10px; border-radius: 15px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.03); cursor: pointer; }
+        .service-item i { font-size: 24px; color: #555; margin-bottom: 8px; display: block; }
+        .service-item span { font-size: 12px; color: #333; }
+
+        /* باركود الاستلام */
+        .qr-banner { background: var(--dark-blue); margin: 15px; padding: 15px; border-radius: 20px; color: white; display: flex; justify-content: space-between; align-items: center; cursor: pointer; }
+        .qr-banner-text h4 { margin: 0; font-size: 16px; }
+        .qr-banner-text p { margin
